@@ -72,4 +72,6 @@ A full-stack platform for evaluating AI agents through adversarial scenarios, ex
 
 ⭐ Thanks for visiting my profile!
 
+[![Profile Views](https://komarev.com/ghpvc/?username=adiityakrsingh&style=flat-square&color=blueviolet)](https://github.com/adiityakrsingh)
+
 </div>
