@@ -50,7 +50,6 @@ A full-stack platform for evaluating AI agents through adversarial scenarios, ex
 **Tech:** FastAPI • React • Vite • PostgreSQL • Docker
 
 [![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adiityakrsingh/AI-Probe)
-[![Watch Demo](https://img.shields.io/badge/Watch%20Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/1b0DmTlhD6w)
 
 ---
 
